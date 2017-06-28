@@ -2,4 +2,4 @@ If you don't care about the nitty-gritty of NodeJS projects, you can just downlo
 
 Once your settings are configured, you should re-zip the project. Note that when re-zipping, you should **not** re-zip the `alexa-libby` directory, but instead its contents: ![](http://drp.joe.sh/oaor4rFYui/pb-CnmXmRlWU6.png)
 
-Now that you have your Zip file, you can return to the [Lambda Dashboard](https://console.aws.amazon.com/lambda/home), click on your skill, and under the Code tab click the Upload button to uploader your configured Zip file.
+Now that you have your Zip file, you can return to the [Lambda Dashboard](https://console.aws.amazon.com/lambda/home), click on your skill, and under the Code tab click the Upload button to upload your configured Zip file.
