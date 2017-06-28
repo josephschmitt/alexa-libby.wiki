@@ -19,8 +19,7 @@
 
 **Deploying The Project to Lambda**
 - [[Using the Pre-packaged Zip File]]
-- [[Building the Project From Source]]
-- [[Upload Using the Command Line]]
+- [[Producing a Package From Source]]
 
 ---
 
