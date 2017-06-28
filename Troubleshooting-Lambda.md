@@ -1,1 +1,1 @@
-As of right now, Alexa Skills only work with Lambda functions deployed to US East-1 (N. Virginia) and EU (Ireland).
+As of right now, Alexa Skills only work with Lambda functions deployed to US East-1 (N. Virginia) and EU (Ireland). You can find more information about Lambda and Alexa Skill on [Amazon's Developer Portal](https://developer.amazon.com/public/solutions/alexa/alexa-skills-kit/docs/developing-an-alexa-skill-as-a-lambda-function).
