@@ -1,0 +1,1 @@
+If you don't care about the nitty-gritty of NodeJS projects, you can just download the `alexa-libby.zip` file from the [latest release](https://github.com/josephschmitt/alexa-libby/releases/latest/), update the [`config/default.json`](../blob/master/config/default.json) file with your [configured server settings], re-zip, and [upload to lambda].
