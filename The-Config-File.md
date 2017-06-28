@@ -1,4 +1,4 @@
-Libby is configured by a JSON file that lives at [`config/default.json`](../master/config/default.json). 
+Libby is configured by a JSON file that lives at [`config/default.json`](../blob/master/config/default.json). 
 
 The config is loaded by the [config](https://www.npmjs.com/package/config) module, which gives it a few cool powers. First, if you load Libby into your own project, you can have a single config JSON file for both your project and Libby. This is why Libby's settings live inside the `alexa-libby` key of the config file, and not at the root. Second, you can create a `local.json` file next to `default.json`, and any values inside of `local` will override the ones inside of `default`. This is useful since `default.json`is version-controlled, and `local.json` is ignored by git, meaning you'll never accidentally commit your server settings if you use the `local.json` file. Just note that the config files do a merge, so any keys you leave in `default` and don't override by `local` will appear in the final config.
 
