@@ -1,4 +1,4 @@
-There are 3 sections to the `alexa-libby` config:
+There are 3 sections to the `alexa-libby` [config](../master/config/default.json):
 
 1. `"server"`: This contains basic information about your server. Inside this config are keys for
 `"hostname"` and `"port"`. If you set these values here, they will be inherited by configurations
