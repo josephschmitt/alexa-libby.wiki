@@ -17,7 +17,7 @@
 - [[Upload Using the Command Line]]
 
 ### Configuring the AWS Alexa Skill
-- [[Basic Skill Configuration]]
+- [[Creating the AWS Alexa Skill]]
 - [[Troubleshooting the Interaction Model]]
 - [[Troubleshooting Intent Slots]]
 
