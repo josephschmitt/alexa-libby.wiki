@@ -19,7 +19,7 @@ The API directory contains the necessary modules needed for communicating with t
 - `getProvider.js`: This module is responsible for returning the correct instance of an API provider given a provider type. You give it a type such as "movies", and it'll return the correct API service used to load movies from your PVR server based on the config file.
 - `index.js` This lists the currently active API providers that are available. If the API isn't listed here, it's not supported. The keys here must match the value set in the config, so if you're trying to add a new PVR provider, keep that in mind.
 
-The rest of the files in this directory are the individual API provider modules. They all conform to the same Interface, meaning they all have the exact same list of functions and return the exact same structured data. This allows the rest of the code to not care if it's calling "search" on Couch Potato or Radarr, it just cares that it gets back an Object with a `title`. All API providers modules must contain the following functions:
+The rest of the files in this directory are the individual API provider modules. They all conform to the same Interface, meaning they all have the exact same list of functions and return the exact same structured data. This allows the rest of the code to not care if it's calling "search" on Couch Potato or Radarr, it just cares that it gets back an Object with a `title`. All API provider modules must expose the following functions:
 
 1. `default` -- The default function returns an instance of the API provider. This is mostly used internally.
 2. `list` -- The list function simply lists out the media currently available on the PVR server. It takes an optional parameter which allows you to filter the list by title.
