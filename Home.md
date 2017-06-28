@@ -21,7 +21,7 @@
 - [[Troubleshooting Intent Slots]]
 
 ### Local Development
-- [[Project Settings and Requirements]]
+- [[Project Structure]]
 - [[Testing Changes]]
 - [[Running Unit Tests]]
 - [[Contributing]]
