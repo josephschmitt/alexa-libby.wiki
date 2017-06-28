@@ -45,7 +45,7 @@ The handlers are the meat and potatoes of this project, and is where the majorit
 
 ## Responses
 
-The responses functions are helper functions intended to centralize what our skill actually responds with when it receives an intent request. The Responses are broken down into the exact same types as the handlers: general, movies, and shows.
+The response functions are helper functions intended to centralize what our skill actually responds with when it receives an intent request. The Responses are broken down into the exact same types as the handlers: general, movies, and shows.
 
 The responses themselves are actually tagged template functions. This means that when using them, you have to call them as a function instead of just using them directly like you would a string. The reason for this is they take dynamic variables in their responses, such as the movie name or release date. So instead of simply responding with `ADD_NOT_FOUND`, we respond with `ADD_NOT_FOUND('The Dark Knight')`, which turns into: "No movie found for The Dark Knight".
 
