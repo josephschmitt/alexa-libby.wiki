@@ -49,6 +49,10 @@ The [response functions](../blob/master/src/responses/) are helper functions int
 
 The responses themselves are actually tagged template functions. This means that when using them, you have to call them as a function instead of just using them directly like you would a string. The reason for this is they take dynamic variables in their responses, such as the movie name or release date. So instead of simply responding with `ADD_NOT_FOUND`, we respond with `ADD_NOT_FOUND('The Dark Knight')`, which turns into: "No movie found for The Dark Knight".
 
+## Lib
+
+This directory contains generic library helper functions used through the application. Any reusable code that isn't related to API, Handlers, or Responses should go in here.
+
 # Models
 
 The [`models/`](../blob/master/models) contains files used to generate the Interaction Models the ASK uses to interpret what you've asked Alexa to do. The primary way this works is through the use of sample utterances, which are phrases you provide to Alexa that shows how you should parse what the user is asking for.
