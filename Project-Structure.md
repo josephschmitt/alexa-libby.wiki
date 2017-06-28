@@ -28,7 +28,26 @@ The rest of the files in this directory are the individual API provider modules.
 
 ## Handlers
 
+The handler functions are responsible for handling the various intents it receives from Amazon. Each function exported from a handler module maps to a specific intent request from the ASK request.
+
+The handlers are grouped into 3 different types:
+
+### General
+The general handlers handle things such as the Welcome and Help intents, as well as what to do when the user says "Yes", "No", or "Cancel".
+
+### Movies
+The movie handlers handle the intents for adding and finding a movie.
+
+### Shows
+The shows handlers handle the intents for adding and finding tv shows.
+
+The handlers are the meat and potatoes of this project, and is where the majority of the exciting logic goes. They're also the most important to be well unit-tested, as they directly affect what users see and hear from Alexa.
+
 ## Responses
+
+The responses functions are helper functions intended to centralize what our skill actually responds with when it receives an intent request. The Responses are broken down into the exact same types as the handlers: general, movies, and shows.
+
+The responses themselves are actually tagged template functions. This means that when using them, you have to call them as a function instead of just using them directly like you would a string. The reason for this is they take dynamic variables in their responses, such as the movie name or release date. So instead of simply responding with `ADD_NOT_FOUND`, we respond with `ADD_NOT_FOUND('The Dark Knight')`, which turns into: "No movie found for The Dark Knight".
 
 # Models
 
