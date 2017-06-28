@@ -12,7 +12,7 @@ The API directory contains the necessary modules needed for communicating with t
 
 ### Glossary of Terms
 - **Provider**: A provider is the PVR service being used to track movies and TV shows, for example Sonarr or Couch Potato.
-- ** Provider Type**: Movies or TV Shows. A provider type is linked to a single provider, so that the application can request the API for "movies" and it'll get the correct PVR provider.
+- **Provider Type**: Movies or TV Shows. A provider type is linked to a single provider, so that the application can request the API for "movies" and it'll get the correct PVR provider.
 
 - `config.js`: This module is responsible for reading the configuration settings set in the config JSON files. It also handles inheriting `server` settings in all of the providers. It exports a function that simply returns a JSON object with the config needed to initialize an API instance based on what provider 
 - `getProvider.js`: This module is responsible for returning the correct instance of an API provider given a provider type. You give it a type such as "movies", and it'll return the correct API service used to load movies from your PVR server based on the config file.
