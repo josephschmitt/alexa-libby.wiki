@@ -59,4 +59,6 @@ The [`models/`](../blob/master/models) contains files used to generate the Inter
 
 Alexa works best by giving it as many different phrases and wordings as possible. Since it can get wholly unmanageable to hand-write a bunch of variations of the same phrases, we instead use the [alexa-utterances](https://www.npmjs.com/package/alexa-utterances) project to take a model template and use it to generate a huge list of sample utterances. The template model used to generate each slot can be found in [`models/schemas/`](../blob/master/models/schemas). Contributions to these models is highly encouraged, as the more variation we have the more accurate Alexa will be.
 
+After you make changes to the models, run `npm run gen-interaction` to output the changes into the [`interaction_model`](../blob/master/interaction_model) directory. Always make sure to commit these newly generated files alongside your model changes, as some people might only copy these from the Github page and not from their locally downloaded directory.
+
 # Unit Tests
