@@ -16,6 +16,8 @@ field tells  Libby  what service you use to track movies. Valid values are `"cou
 If you don't use a provider (for example you only track tv shows and not movies), make sure to
 delete that entire section of the config, otherwise you'll get an error.
 
+You can see some common configuration setups in [[Sample Configs]].
+
 ### Artwork
 
 As of Libby v1.2.0, there is now an optional `"artwork"` section for enabling showing media artwork in an Alexa card. This section has one required field: a `"tmdbApiKey"`. You'll need to fill this out with your own API Key [from TMDB](http://developers.themoviedb.org) in order to get the artwork to load correctly:
