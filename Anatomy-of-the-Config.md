@@ -20,7 +20,7 @@ You can see some common configuration setups in [[Sample Configs]].
 
 ### Artwork
 
-As of Libby v1.2.0, there is now an optional `"artwork"` section for enabling showing media artwork in an Alexa card. This section has one required field: a `"tmdbApiKey"`. You'll need to fill this out with your own API Key [from TMDB](http://developers.themoviedb.org) in order to get the artwork to load correctly:
+As of Libby v1.2.0, there is now an optional `"artwork"` section for enabling showing media artwork in an Alexa card. This section has one required field: a `"tmdbApiKey"`. You'll need to fill this out with your own API Key [from TMDB](https://www.themoviedb.org/documentation/api) in order to get the artwork to load correctly:
 
 ```
   "server": {...},
